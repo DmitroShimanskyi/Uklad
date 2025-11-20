@@ -1,0 +1,40 @@
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+#all{
+    display: flex;
+    flex-direction: row;
+}
+
+header{
+    background-color: red;
+    height: 10vh;
+    
+}
+#main{
+    background-color: rgb(189, 189, 189);
+    height: 70vh;
+    width: 100%;
+}
+
+
+#right{
+    background-color: rgb(27, 167, 27);
+    height: 80vh;
+    width: 40%;
+}
+
+
+#left{
+    height: 80vh;
+    width: 100%;
+}
+
+footer{
+    height: 20vh;
+    width: 100%;
+    background-color: rgb(184, 105, 1);
+}
